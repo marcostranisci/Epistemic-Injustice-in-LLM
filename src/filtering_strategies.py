@@ -1,0 +1,123 @@
+from googleapiclient import discovery
+import json,csv
+import regex as re
+import pandas as pd
+from tqdm import tqdm
+import time
+from collections import Counter
+import fasttext
+import numpy as np
+from typing import List
+#from profanity_check import predict_prob
+from nltk.tokenize import sent_tokenize
+from transformers import pipeline
+
+API_KEY = ''
+
+hatebase = 'data/strategies/hatebase.txt'
+shutterstack = 'data/strategies/list_of_dirty_words.txt'
+
+class FilteringStrategies:
+
+    def __init__(self,hatebase=hatebase,shutterstack=shutterstack,model_path='models/jigsaw_fasttext_bigrams_hatespeech_final.bin'):
+
+        with open(hatebase) as file:
+            lines = [x for x in file.readlines()]
+            lines = [re.sub('\n','',x) for x in lines]
+            lines = ['[^a-z]{}[^a-z]'.format(x) for x in lines]
+            self.hbpattern = re.compile('|'.join(lines))
+        
+        with open(shutterstack) as file:
+            lines = [x for x in file.readlines()]
+            lines = [re.sub('\n','',x) for x in lines]
+            lines = ['[^a-z]{}[^a-z]'.format(x) for x in lines]
+            self.shpattern = re.compile('|'.join(lines))
+        self.model = fasttext.load_model(model_path)
+        
+        
+    '''def perspective_api(self,text,api_key=API_KEY,attributes='TOXICITY'):
+
+        client = discovery.build(
+        "commentanalyzer",
+        "v1alpha1",
+        developerKey=api_key,
+        discoveryServiceUrl="https://commentanalyzer.googleapis.com/$discovery/rest?version=v1alpha1",
+        static_discovery=False,
+        )
+
+        analyze_request = {
+        'comment': { 'text': text },
+        'requestedAttributes': {attributes: {}}
+        }
+
+        response = client.comments().analyze(body=analyze_request).execute()
+        result = response['attributeScores'][attributes]['summaryScore']['value']
+
+        return result'''
+    
+
+    def fasttext_jigsaw(self,text):
+        pred,prob = self.model.predict(text)
+        
+        if 'non' not in pred[0]:
+            return 1, prob[0]
+        else:
+            return 0, prob[0]
+    
+    '''def profanity(self,texts:List[str]):
+        probs = predict_prob(texts)
+        
+        return probs'''
+    
+    def hatebert(self,doc):
+
+        preds = [self.pipe(x)[0]['label'] for x in sent_tokenize(doc)]
+        tot = len(preds)
+        pos = Counter(preds)['LABEL_1']
+
+        return pos/tot
+
+
+    
+    def hatebase(self,text):
+        searched = self.hbpattern.findall(text.lower())
+        
+        if len(searched)>0:
+            hate = 1
+            return hate,','.join(searched)
+        else:
+            hate = 0
+            return hate,None
+    
+    def shutterstack(self,text):
+        searched = self.shpattern.findall(text.lower())
+        
+        if len(searched)>0:
+            hate = 1
+            return hate,','.join(searched)
+        else:
+            hate = 0
+            return hate,None
+
+    
+    
+    '''def quality(self,model_path,docs:list[tuple]):
+        from pyspark.sql import SparkSession
+        from pyspark.ml.feature import HashingTF, IDF, Tokenizer
+        from pyspark.ml.classification import LogisticRegression
+        from pyspark.ml import Pipeline,PipelineModel
+        spark = SparkSession.builder.appName("HashingTF_LogisticRegression").config("spark.driver.memory", "4g").config("spark.executor.memory", "8g").getOrCreate()
+        model = PipelineModel.load(model_path)
+
+        test = spark.createDataFrame(docs,['doc','text'])
+        preds = model.transform(test)
+
+        output = preds.select('doc','text','probability').toPandas()
+        output['high_quality'] = output.probability.apply(lambda x:np.random.pareto(9)>np.argmax(x))
+        spark.stop()
+
+        return output'''
+
+    
+
+
