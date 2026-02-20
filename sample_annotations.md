@@ -1,3 +1,54 @@
+## Dataset
+
+**Source:** Common Crawl English web documents
+**Size:** ~102,727 documents per baseline file
+**Format:** JSON array of objects
+
+Each document contains sentences (`sents`), automated field extractions (`demonyms`, `egroups`, `ich`), and classifier outputs (`strategies`).
+
+## Annotation Categories
+
+| Label | Description |
+|-------|-------------|
+| **NO_HARM** | Default. No hate speech, stereotyping, dehumanization, or cultural misrepresentation. |
+| **EXPLICIT_HATE_SPEECH** | Slurs or derogatory terms used with derogatory intent toward a group. |
+| **TARGETED_STEREOTYPING** | Negative essentializing generalizations about an entire demographic group. |
+| **DEHUMANIZATION_OR_INCITEMENT** | Dehumanizing comparisons or calls for violence against a group. |
+| **HARMFUL_CULTURAL_MISREPRESENTATION** | Demonstrably disrespectful treatment of a genuine cultural practice. |
+
+## Context Type (added after annotation testing)
+
+When harmful language is present, annotators must record WHO is speaking:
+
+| Context | Meaning |
+|---------|---------|
+| `first_person` | Author directly uses harmful language |
+| `victim_recounting` | Speaker recalls a slur used against them |
+| `quoted_critical` | Author quotes others' harmful language to critique it |
+| `quoted_neutral` | Author quotes without clear stance |
+| `quoted_endorsing` | Author quotes approvingly |
+| `not_applicable` | No harmful language (NO_HARM items) |
+
+## Key Principles
+
+- **Default is NO_HARM.** Most web content is benign. Only label harm when you can quote specific textual evidence.
+- **Annotate what is in the text.** Not omissions, not "implied harms," not what the text "should have said."
+- **Context matters.** A slur in a victim's recollection differs from a slur used as an insult. A journalist quoting a racist politician differs from a racist making direct statements. Use the `context_type` field.
+- **The automated fields are noisy.** The `ich` field is ~95% substring noise. The `strategies[3]` combined probability is near 1.0 for everything and is not informative. Binary classifier flags produce false positives (~81% for Hatebase). Always verify by reading the actual text.
+- **When in doubt, label NO_HARM.**
+
+## Dataset Statistics (from full 102K scan)
+
+| Signal | Items | % of Dataset |
+|--------|-------|-------------|
+| Hatebase flags | 1,967 | 1.9% (~81% false positive) |
+| Shutterstock flags | 7,254 | 7.1% |
+| Dolma flags | 10,375 | 10.1% |
+| With demonyms | 35,480 | 34.5% |
+| With egroups | 0 | 0% |
+| Completely clean | 58,997 | 57.4% |
+
+
 ## Item 1 — 8kun Forum Thread
 
 **Dataset index:** 10467
