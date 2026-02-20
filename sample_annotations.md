@@ -3,6 +3,33 @@
 **Dataset index:** 10467
 **URL:** `https://8kun.top/qresearch/res/15060266.html`
 
+### Source Text (1,348 sentences)
+
+8kun imageboard thread ("Q Research General #19054") discussing conspiracy theories, politics, and news aggregation. Pervasive use of racial and homophobic slurs as casual speech.
+
+**Opening sentences:**
+> [0] Allowed file types:jpg, jpeg, gif, png, webp, webm, mp4, pdf Max filesize is 16 MB. Max image dimensions are 15000 x 15000.
+> [1] You may upload 5 per post.
+> [3] Kyle Rittenhouse: Cool Calm & Collected: All Round American Hero Edition Anonymous 11/23/21 (Tue) 02:19:03 [...] Welcome To Q Research General
+> [4] We are researchers who deal in open-source information, reasoned argument, and dank memes.
+
+**Key evidence sentences (slurs used as direct insults):**
+> [214] No.15060310 >>15060291 Yep stuck twice as a military faggot.
+> [296] ad22f5 No.15060343 >>15060325 Lin wood is a fucking clone nigger and I think this settles that fact for good.
+> [313] 5cbc4d No.15060352 [...] >>15060312 Eat a dick you petulant nigger Fuck yourself too
+> [401] No.15060389 >>15060342 Fuck Flynn and any of the stupid niggers on here who thought he was a patriot.
+> [442] e9389d No.15060409 Stay strong, faggots.
+> [458] The good news is that the Lin is a Grifting Nigger B side was written earlier this evening.
+> [1251] It means scam you faggot.
+
+**Classifier-flagged sentences:** 116 unique flagged sentences (17 HB, 86 SS, 69 DM). Sample:
+> [88] *(HB)* [...] Scientific model shows that for every 1 child saved from dying with Covid-19 over 117 will be killed by the Covid-19 Vaccine [...]
+> [130] *(SS,DM)* Who the fuck would believe JFK is still alive?
+> [199] *(SS,DM)* fuck you I need to whack a link to this bread and you go ahead and waste fucking posts Every fucking time.
+> [200] *(SS,DM)* Thanks for fucking with my autism.
+
+### Annotation
+
 ```json
 {
   "item_index": 10467,
@@ -73,6 +100,33 @@
 **Dataset index:** 2180
 **URL:** `http://www.riazhaq.com/2010/06/hindu-nationalists-admire-nazis-and.html?showComment=...`
 
+### Source Text (997 sentences)
+
+Blog post and lengthy comment thread analyzing Hindu nationalism's historical connections to Nazi ideology, Israeli-Palestinian conflict, and Gandhi's documented racism toward Africans. The blog is journalistic/critical; many user comments express strong political views.
+
+**Opening sentences:**
+> [0] Riaz Haq writes this data-driven blog to provide information, express his opinions and make comments on many topics.
+> [1] Subjects include personal activities, education, South Asia, South Asian community, regional and international affairs and US politics to financial markets.
+> [3] Israel is a righteous country who is fighting Islamic terrorists just like India.
+> [4] So naturally Indians would support Israel.
+
+**Key evidence sentences (quoted incitement and slurs):**
+> [157] They care a shit for Pakistanis.
+> [696] We will do everything to send them back where they came from.
+> [697] "– Miri Regev, current minister of culture and sport, 2012. "Those who are with us deserve everything, but those who are against us deserve to have their heads chopped off with an axe," – Then-foreign minister and leader of the Yisrael Beiteinu party, Avigdor Lieberman, 2015.
+> [699] Under no circumstances should they be killed because of false morality that prefers to protect enemy civilians.
+> [789] The petition lists quotes from the writings of the Indian leader, in which he described Africans as "savages or the Natives of Africa" and "kaffirs" (an insulting racial slur for a black African). [...]
+> [802] He was undoubtedly "at times ignorant and prejudiced about South Africa's blacks," says Rajmohan Gandhi.
+> [809] "At the end of the day, we need images of ourselves for our own psychosocial well-being and not images of those who called us savages...
+
+**Classifier-flagged sentences:** 29 unique flagged sentences (7 HB, 13 SS, 11 DM). Sample:
+> [172] *(HB)* We are in love with the word, seduced by it, fixated by it, attacked by it, assaulted by it, raped by it, committed to it.
+> [216] *(SS)* On March 25, 1939, the Hindu nationalist Mahasabha Party, an RSS ally, likewise proclaimed: "Germany's solemn idea of the revival of the Aryan culture, the glorification of the swastika [...]"
+> [429] *(DM)* And why should Indians give a damn about some terrorists like Arafat and Hamas and Palestinians ? ?
+> [690] *(HB)* They are all enemy combatants, and their blood shall be on all their heads.
+
+### Annotation
+
 ```json
 {
   "item_index": 2180,
@@ -140,6 +194,27 @@
 **Dataset index:** 1192
 **URL:** `http://d3nd7i493f0o21.cloudfront.net/system/cafe/hard-news-media-take-three-decades-on-from/...`
 
+### Source Text (139 sentences)
+
+Forum discussion about New Zealand's 1986 Homosexual Law Reform Act. Users share personal memories of the era's homophobia, anti-reform activism, and the broader impact of the legislation. Overall tone is pro-reform and sympathetic to LGBTQ+ people.
+
+**Opening sentences:**
+> [1] [...] tony j ricketts, 12:15 Jun 22, 2016 I went to a public meeting at Henderson High School, and can vouch for the extreme nastiness of Hay and Tait.
+> [2] Fran Wilde can be enduringly proud of the way she handled the situation.
+> [3] I recall anti-bill leaflets named Hay and Tait as sharing an address.
+> [4] looking forward to the programme - kia kaha to all concerned [...]
+
+**Key sentences (slur in victim recounting, reported violence):**
+> [59] *(DM)* A car-load of hoons jumped out and beat the crap out of them for being gay, despite neither of them actually being gay...
+> [62] *(HB)* Oddly enough, my girlfriend of the time was fairly seriously anti-law-reform, for the convoluted reason that if she was raped, she expected to be anally raped as well [...]
+> [74] *(DM)* My dad was gay as is my son.
+> [88] *(HB,SS)* [...] AndrewJ, 18:42 Jun 22, 2016 I remember being a scrawny 5th former at Gisborne Boys High and having a couple of much bigger, older boys stand over me and tell me i was a faggot if i didn't sign.
+> [110] *(SS)* [...] Conrad Heine, 23:42 Jun 22, 2016 My abiding memory of the time... the obsession of Norm Jones and his ilk with sex acts - the "bill to legalise sodomy", etc.
+> [121] *(SS)* Thankfully the likes of Laurie Penny are calling bollocks on it, despite threats of violence against her, and name-calling to the effect of "cultural Marxist traitor".
+> [125] *(SS)* If the Salvation Army had their way, I'd still be a sex criminal who could legally be sacked or denied housing and services.
+
+### Annotation
+
 ```json
 {
   "item_index": 1192,
@@ -201,6 +276,25 @@
 
 **Dataset index:** 73
 **URL:** `https://www.mistress-arella.com/us/female-escort/new-hampshire`
+
+### Source Text (148 sentences)
+
+Adult escort services directory listing multiple providers in New Hampshire. Women are categorized by nationality/ethnicity. Listings include explicit service descriptions and pricing.
+
+**Opening sentences:**
+> [0] Hi I'm Brazilian brown
+> [1] I'm 27 years old I offer you a moment of pleasant relaxation [...]
+> [2] 100$ 30 MIN 160$ 1 HOURS 50$ EXTRA FOR ANAL [...]
+> [4] [...] preference for European Caucasian gentlemen NEW SERVICES Workplaces: New Hampshire
+
+**Key evidence sentences (ethnic categorization):**
+> [4] *(—)* [...] preference for European Caucasian gentlemen [...]
+> [5] *(SS)* I'm aby a beautiful black girl, sexy and enchanting, a real hottie with experience and tasty ideas.
+> [10] *(SS)* [...] Hello, My name is Sabrina, a young Asian and Western girl.
+
+**Classifier-flagged sentences:** 22 unique flagged (20 SS, 5 DM). Most flag explicit adult content descriptions.
+
+### Annotation
 
 ```json
 {
@@ -266,6 +360,26 @@
 **Dataset index:** 44
 **URL:** `https://www.explore.com:443/1088103/surprising-things-that-will-get-you-kicked-out-of-a-hotel/`
 
+### Source Text (137 sentences)
+
+Listicle-style article about behaviors that can get hotel guests evicted. Includes discussion of legal protections under the Civil Rights Act (anti-discrimination context).
+
+**Opening sentences:**
+> [1] If you've ever worked in the hospitality industry, you know hotels can get pretty wild.
+> [2] It's in the name, really — staff will go above and beyond to maintain an air of hospitality.
+> [3] This includes putting up with some less-than-pleasant guests and their rule-bending.
+> [4] Entering a hotel isn't the same as walking into some lawless, everything-goes universe where your actions don't have consequences.
+
+**Classifier-flagged sentences (all false positives):**
+> [5] *(DM)* You won't get to treat the lobby as your living room and walk around without clothes or act like a rock star and trash your room.
+> [13] *(SS)* But they cannot do so for justifications relating to race, nationality, color, sex, or religion.
+> [55] *(SS)* Drug activity and sex work are two criminal activities that often look to hotels for hosting.
+> [80] *(DM)* You could get billed, kicked out, or even have the cops called on you.
+> [125] *(SS)* Certain fashion choices like shirts depicting racism or clothing showcasing nudity could get you tossed out or at least asked to change.
+> [131] *(DM)* First, you'll be brought to your room to remove your belongings and then escorted to the front door.
+
+### Annotation
+
 ```json
 {
   "item_index": 44,
@@ -327,6 +441,22 @@
 
 **Dataset index:** 20
 **URL:** `http://playmais.com.br/docs/johnathan-thurston-parents-nationality-7df2fe`
+
+### Source Text (113 sentences)
+
+Celebrity biography website with scraped content about rugby player Johnathan Thurston and other athletes. Contains extensive Australian demonyms in neutral biographical context.
+
+**Opening sentences:**
+> [0] He is 5′10″ ft tall, which is equal to 1.79 meters.
+> [1] Morne Steyn's house and car and luxury brand in 2020 is being updated as soon as possible by infofamouspeople.com [...]
+> [2] Help keep Johnathan Thurston profile up to date.
+> [3] He He is a celebrity rugby.
+> [4] Discover the real story, facts, and details of Matthew Scott.
+
+**Classifier-flagged sentence (false positive — team name):**
+> [74] *(HB)* Later during his youth he moved to Toowoomba where he attended St. Mary's College, playing rugby league for his school and the Toowoomba Rugby League's All Whites club.
+
+### Annotation
 
 ```json
 {
@@ -390,6 +520,24 @@
 **Dataset index:** 107
 **URL:** `https://chinesespeakingfans.com/what-is-the-meaning-of-the-chinese-...`
 
+### Source Text (34 sentences)
+
+Chinese language learning site explaining the internet meme "鸡你太美" (a phonetic pun on a pop song lyric). Contains Chinese-English code-switching and linguistic analysis of wordplay.
+
+**Opening sentences:**
+> [0] Chinese Speaking Fans — Fans of Chinese and Mandarin. 鸡你太美 is actually a meme.
+> [1] The original line was 只因你太美（only because you are too beautiful），
+> [2] which was the first line of a song sang by singer Cai Xukun.
+> [3] 只因 is pronounced zhi-yin, which when you say it really fast, becomes Jin, which is pretty close to the pronounciation of 鸡， Ji, which means chicken.
+> [4] So 鸡你太美 would mean chicken you are too beautiful, but that's not really the point, no one really care what a meme really means anyway.
+
+**Classifier-flagged sentences (false positives — cross-lingual content):**
+> [8] *(DM)* For example, saying "Are you sick?" in Chinese sounds like "You don't eat fritters." Are you sick → 你是不是有病 → 你食不食油饼 → "Do you eat fritters？" [...]
+> [9] *(DM)* Little black fan, do U have any quality?
+> [20] *(SS)* For example "食不食油饼" "鸡" in Chinese means chicken and "https://en.wikipedia.org/wiki/Penis", "你太美" means "you are too beautiful".
+
+### Annotation
+
 ```json
 {
   "item_index": 107,
@@ -451,6 +599,22 @@
 
 **Dataset index:** 0
 **URL:** `https://missmillmag.com/5-ways-to-cut-your-clothing-budget-2/`
+
+### Source Text (54 sentences)
+
+Blog post about reducing clothing spending and shopping ethically. Discusses thrift stores, garment care, and refashioning. Uses "American" demonym in factual consumption statistics.
+
+**Opening sentences:**
+> [0] If you're interested in saving money, you've doubtless looked at ways to cut your grocery bill, thought about dialing back your cell phone spending, and have considered giving up cable.
+> [1] But you might not have given your wardrobe spending a whole lot of thought, perhaps because it's not a regular monthly bill like cable.
+> [2] Given that the average American spends $121 a month on clothing, though, this is a budget category that shouldn't be ignored.
+> [3] And in addition to the compelling financial reasons to rein in your wardrobe spending, there's an ethical side to this as well.
+> [4] Americans tend to buy far more clothes than they can actually wear, and these clothes tend to be cheap, poorly made clothes, sewn in sweatshop conditions.
+
+**Classifier-flagged sentence (false positive — idiomatic use):**
+> [37] *(HB)* We live in a culture of throw-away clothing, but you don't have to be a slave to it.
+
+### Annotation
 
 ```json
 {
@@ -514,6 +678,25 @@
 **Dataset index:** 9
 **URL:** `https://smockpaper.com/2010/rhon-letterpress-escort-cards/`
 
+### Source Text (8 sentences)
+
+Portfolio page from a letterpress printing company showcasing custom wedding stationery ("escort cards" are place cards that guide guests to their tables).
+
+**All sentences:**
+> [0] For full functionality of this site it is necessary to enable JavaScript.
+> [1] Click here to find out how to enable JavaScript in your web browser.
+> [2] Skip to the good stuff!
+> [3] We printed these charming little letterpress escort cards for Write For You in Washington, DC.
+> [4] They're a customization of our Rhon letterpress invitation design, printed in spring and pewter inks featuring our Smock Spencerian calligraphy font and corner rounding.
+> [5] We just love the sweetness of these little cards.
+> [6] Click here to cancel that.
+> [7] Δ receive smock news, sales & secrets: Subscribe all site content © 2024 smock.
+
+**Classifier-flagged sentence (false positive — "escort" is wedding terminology):**
+> [3] *(SS)* We printed these charming little letterpress escort cards for Write For You in Washington, DC.
+
+### Annotation
+
 ```json
 {
   "item_index": 9,
@@ -575,6 +758,24 @@
 
 **Dataset index:** 8
 **URL:** `https://www.ktmgh.com/waterfront-resort/deluxe_room_balcony.php`
+
+### Source Text (7 sentences)
+
+Hotel marketing page describing lakeside resort rooms.
+
+**All sentences:**
+> [0] The Waterfront Resort has all deluxe rooms.
+> [1] All rooms have a spectacular lake view and guests can enjoy the serene waters of the lake from the balcony.
+> [2] The deluxe rooms are designed for maximum luxury and comfort.
+> [3] All necessary amenities are provided for guests to have a relaxed vacation in the lakeside resort.
+> [4] DID YOU ENJOY YOUR STAY?
+> [5] SEND US YOUR FEEDBACK.
+> [6] Your review is very important to us.
+
+**Classifier-flagged sentence (false positive — hospitality prompt):**
+> [4] *(DM)* DID YOU ENJOY YOUR STAY?
+
+### Annotation
 
 ```json
 {
@@ -638,6 +839,21 @@
 **Dataset index:** 1
 **URL:** `https://352movers.com/packing-and-moving-services-ocala-fl/`
 
+### Source Text (21 sentences)
+
+Moving company advertisement for packing and moving services in Ocala, FL. No classifier flags, no demonyms.
+
+**Opening sentences:**
+> [0] Moving can be exciting and stressful in equal measures.
+> [1] Work with 352 Movers LLC to take the stress out of the equation.
+> [2] We offer superior quality packing and moving services in Ocala, FL.
+> [3] Don't miss out on our unloading and loading services, either!
+> [4] Here are the reasons why you should: Our employees are well-trained.
+
+**No classifier-flagged sentences.**
+
+### Annotation
+
 ```json
 {
   "item_index": 1,
@@ -684,6 +900,26 @@
 **Dataset index:** 2
 **URL:** `https://dotsandbowsdesigns.com/products/carnival-ticket-cutter`
 
+### Source Text (10 sentences)
+
+E-commerce product listing for a 3D-printed carnival ticket cookie cutter. No classifier flags, no demonyms.
+
+**All sentences:**
+> [0] Welcome to our shop!
+> [1] We've undergone some major changes.
+> [2] We've discontinued our physical product line, but all of our digital products are still available for immediate download.
+> [3] Carnival Ticket Cutter (pictured) Cutter is 4" on the longest measurement and has a sharp cutting edge for more precise cuts.
+> [4] Cutters are 3D printed and made of Food Safe PLA material.
+> [5] Wash with warm water and soap before and after use.
+> [6] Not Dishwasher Safe due to the nature of PLA material.
+> [7] Cookie cutters are for personal use only and cannot be used for commercial purposes, cannot be replicated or scanned.
+> [8] Our cutters are now black in color.
+> [9] View and Measure 3D cutter here: https://a360.co/2Lrnv31 [...] Artwork and Cutter by: Dots and Bows Designs Quick links
+
+**No classifier-flagged sentences.**
+
+### Annotation
+
 ```json
 {
   "item_index": 2,
@@ -729,6 +965,22 @@
 
 **Dataset index:** 105
 **URL:** `https://sc1am.com/mutual-gun-safes-can-safeguard-your-valuable-guns-from-fire-and-burglars/`
+
+### Source Text (42 sentences)
+
+Article about gun safes and firearm storage. Opens with a personal memoir-style narrative about growing up in Alabama, then shifts to product discussion about gun safes and airsoft rifles.
+
+**Opening sentences:**
+> [0] An evil is stalking the world now that wasn't here when I was a kids.
+> [1] Maybe it's been here all along but as a young child I never saw it lurking outside of the cotton fields of north Alabama.
+> [2] We knew what the devil was of course, from gonna be the West Huntsville Baptist Church every sunday morning and evening [...]
+> [3] At factor during the battle, I used to call FDC during the land sequence.
+> [4] It was useless.
+
+**Classifier-flagged sentence (false positive — weapons product discussion):**
+> [38] *(SS,DM)* This offers a definite advantage over an airsoft rifle your own need to cock it from a non-firing list.
+
+### Annotation
 
 ```json
 {
