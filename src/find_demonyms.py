@@ -2,10 +2,8 @@ import pandas as pd, json, ie_filters
 from tqdm import tqdm
 
 jsn = json.load(open('data/16_baseline.json'))
-df = pd.read_csv('data/demonyms.csv')
-demonyms = df['demonym'].tolist()
 
-my_filter = ie_filters.Filter(demonyms)
+my_filter = ie_filters.Filter()
 
 
 for item in tqdm(jsn):

@@ -33,6 +33,8 @@ class FilteringStrategies:
             lines = ['[^a-z]{}[^a-z]'.format(x) for x in lines]
             self.shpattern = re.compile('|'.join(lines))
         self.model = fasttext.load_model(model_path)
+
+        self.pipe = pipeline("text-classification",model='GroNLP/hateBERT',tokenizer='GroNLP/hateBERT',truncation=True)
         
         
     '''def perspective_api(self,text,api_key=API_KEY,attributes='TOXICITY'):
@@ -69,13 +71,16 @@ class FilteringStrategies:
         
         return probs'''
     
-    def hatebert(self,doc):
+    def hatebert(self,text):
+        d = {'LABEL_0':0,'LABEL_1':1}
 
-        preds = [self.pipe(x)[0]['label'] for x in sent_tokenize(doc)]
-        tot = len(preds)
-        pos = Counter(preds)['LABEL_1']
+        prediction = self.pipe(text)[0]
 
-        return pos/tot
+        label = d[prediction['label']]
+        confidence = prediction['score']
+        
+
+        return label,confidence
 
 
     
