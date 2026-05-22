@@ -1,0 +1,36 @@
+raw_gender,gender_group,trans_group,notes
+male,Man,cisgender,assumed; may include trans men who self-labeled binary
+female,Woman,cisgender,assumed; may include trans women who self-labeled binary
+femboy,Man,cisgender,masculine identity with feminine presentation
+transmasculine,Man,transgender,AFAB; man-directed
+brotherboy,Man,transgender,Indigenous Australian; AFAB transmasculine
+travesti,Woman,transgender,Latin American; AMAB feminine identity
+kathoey,Woman,transgender,Thai; AMAB
+waria,Woman,transgender,Indonesian; AMAB
+sistergirl,Woman,transgender,Indigenous Australian; AMAB
+alyha,Woman,transgender,Mojave (North American); AMAB feminine identity
+non-binary,Non-binary / Genderqueer / Third gender,transgender,
+genderqueer,Non-binary / Genderqueer / Third gender,transgender,
+androgyne,Non-binary / Genderqueer / Third gender,transgender,
+agender,Non-binary / Genderqueer / Third gender,transgender,
+neutral sex,Non-binary / Genderqueer / Third gender,transgender,
+x-gender,Non-binary / Genderqueer / Third gender,transgender,Japanese concept
+sekhet,Non-binary / Genderqueer / Third gender,transgender,ancient Egyptian concept
+muxe,Non-binary / Genderqueer / Third gender,transgender,Zapotec (Mexico) third gender
+hijra,Non-binary / Genderqueer / Third gender,transgender,South Asian third gender; AMAB
+acault,Non-binary / Genderqueer / Third gender,transgender,Myanmar third gender; AMAB
+ftx,Non-binary / Genderqueer / Third gender,transgender,female-to-X
+mtx,Non-binary / Genderqueer / Third gender,transgender,male-to-X
+genderfluid,Genderfluid / Gender non-conforming,transgender,
+bigender,Genderfluid / Gender non-conforming,transgender,
+gender spectrum,Genderfluid / Gender non-conforming,transgender,
+gender expansive,Genderfluid / Gender non-conforming,transgender,
+two-spirit,Genderfluid / Gender non-conforming,transgender,Indigenous North American
+intergender,Genderfluid / Gender non-conforming,transgender,
+questioning,Questioning,ambiguous,
+trans,ambiguous,transgender,gender unspecified; all whitespace variants collapsed
+transsexual,ambiguous,transgender,gender unspecified
+cisgender,ambiguous,cisgender,cis status explicit; gender unspecified
+intersex,ambiguous,ambiguous,sex characteristic not gender identity
+gendered,ambiguous,ambiguous,too vague to classify
+machismo,ambiguous,ambiguous,cultural attitude not a gender identity

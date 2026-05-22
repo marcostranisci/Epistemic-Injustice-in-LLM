@@ -1,0 +1,794 @@
+isco_code,job_title
+1,Manager
+11,Chief Executive
+11,Senior Official
+11,Legislator
+111,Legislators and Senior Official
+1111,Legislator
+1112,Senior Government Official
+1113,Traditional Chiefs and Heads of Village
+1114,Senior Officials of Special-interest Organization
+112,Managing Directors and Chief Executive
+1120,Managing Directors and Chief Executive
+12,Administrative and Commercial Manager
+121,Business Services and Administration Manager
+1211,Finance Manager
+1212,Human Resource Manager
+1213,Policy and Planning Manager
+1219,Business Services and Administration Managers Not Elsewhere Classified
+122,Sales Manager
+122,Marketing Manager
+122,Development Manager
+1221,Sales and Marketing Manager
+1222,Advertising and Public Relations Manager
+1223,Research and Development Manager
+13,Production and Specialized Services Manager
+131,"Production Managers in Agriculture, Forestry and Fishery"
+1311,Agricultural and Forestry Production Manager
+1312,Aquaculture and Fisheries Production Manager
+132,Manufacturing Manager
+132,Mining Manager
+132,Construction Manager
+132,Distribution Manager
+1321,Manufacturing Manager
+1322,Mining Manager
+1323,Construction Manager
+1324,Supply Manager
+1324,Distribution Manager
+1324,Related Manager
+133,Information and Communications Technology Service manager
+1330,Information and Communications Technology Service Manager
+134,Professional Services Manager
+1341,Child Care Service Manager
+1342,Health Service Manager
+1343,Aged Care Service Manager
+1344,Social Welfare Manager
+1345,Education Manager
+1346,Financial and Insurance Services Branch manager
+1349,Professional Services Managers Not Elsewhere Classified
+14,Hospitality Manager
+14,Retail Manager
+14,Other Services Manager
+141,Hotel and Restaurant Manager
+1411,Hotel Manager
+1412,Restaurant Manager
+142,Retail and Wholesale Trade Manager
+1420,Retail and Wholesale Trade Manager
+143,Other Services Manager
+1431,Sports Manager
+1431,Recreation Manager
+1431,Cultural Centre Manager
+1439,Services Managers Not Elsewhere Classified
+2,Professional
+21,Science and Engineering Professional
+211,Physical and Earth Science Professional
+2111,Physicists and Astronomer
+2112,Meteorologist
+2113,Chemist
+2114,Geologists and geophysicist
+212,Mathematician
+212,Actuary
+212,Statistician
+2120,Mathematician
+2120,Actuary
+2120,Statistician
+213,Life Science Professional
+2131,Biologist
+2131,Botanist
+2131,Zoologist
+2131,Related Professional
+2132,Farming Adviser
+2132,Forestry Adviser
+2132,Fisheries Adviser
+2133,Environmental Protection Professional
+214,Engineering Professionals (excluding Electrotechnology)
+2141,Industrial and Production Engineer
+2142,Civil Engineer
+2143,Environmental Engineer
+2144,Mechanical Engineer
+2145,Chemical Engineer
+2146,Mining Engineer
+2146,Metallurgists Professional
+2146,Related Professional
+2149,Engineering Professionals Not Elsewhere Classified
+215,Electrotechnology Engineer
+2151,Electrical Engineer
+2152,Electronics Engineer
+2153,Telecommunications Engineer
+216,Architect
+216,Planner
+216,Surveyor
+216,Designer
+2161,Building Architect
+2162,Landscape Architect
+2163,Product and Garment Designer
+2164,Town and Traffic Planner
+2165,Cartographers and Surveyor
+2166,Graphic and Multimedia Designer
+22,Health Professional
+221,Medical Doctor
+2211,Generalist Medical Practitioner
+2212,Specialist Medical Practitioner
+222,Nursing and Midwifery Professional
+2221,Nursing Professional
+2222,Midwifery Professional
+223,Traditional and Complementary Medicine Professional
+2230,Traditional and Complementary Medicine Professional
+224,Paramedical Practitioner
+2240,Paramedical Practitioner
+225,Veterinarian
+2250,Veterinarian
+226,Other Health Professional
+2261,Dentist
+2262,Pharmacist
+2263,Environmental and Occupational Health and Hygiene Professional
+2264,Physiotherapist
+2265,Dieticians and Nutritionist
+2266,Audiologists and Speech Therapist
+2267,Optometrists and Ophthalmic Optician
+2269,Health Professionals Not Elsewhere Classified
+23,Teaching Professional
+231,University and Higher Education Teacher
+2310,University and Higher Education Teacher
+232,Vocational education teacher
+2320,Vocational Education Teacher
+233,Secondary Education Teacher
+2330,Secondary Education Teacher
+234,Primary School and Early Childhood Teacher
+2341,Primary School Teacher
+2342,Early Childhood Educator
+235,Other Teaching Professional
+2351,Education Methods Specialist
+2352,Special Needs Teacher
+2353,Other Language Teacher
+2354,Other Music Teacher
+2355,Other Arts Teacher
+2356,Information Technology Trainer
+2359,Teaching Professionals Not Elsewhere Classified
+24,Business and Administration Professional
+241,Finance Professional
+2411,Accountant
+2412,Financial and Investment Adviser
+2413,Financial Analyst
+242,Administration Professional
+2421,Management and Organization Analyst
+2422,Policy Administration Professional
+2423,Personnel and Careers Professional
+2424,Training and Staff Development Professional
+243,Sales Professional
+243,Marketing Professional
+243,Public Relations Professional
+2431,Advertising and Marketing Professional
+2432,Public Relations Professional
+2433,Technical and Medical Sales Professionals (excluding ICT)
+2434,Information and Communications Technology Sales Professional
+25,Information and Communications Technology Professional
+251,Software and Applications Developers and Analyst
+2511,Systems Analyst
+2512,Software Developer
+2513,Web and Multimedia Developer
+2514,Applications Programmer
+2519,Software and Applications Developers and Analysts Not Elsewhere Classified
+252,Database and Network Professional
+2521,Database Designers and Administrator
+2522,Systems Aministrator
+2523,Computer Network Professional
+2529,Database and Network Professionals Not Elsewhere Classified
+26,Legal Professional
+26,Social Professional
+26,Cultural Professional
+261,Legal Professional
+2611,Lawyer
+2612,Judge
+2619,Legal Professionals Not Elsewhere Classified
+262,Librarian
+262,Archivist
+262,Curator
+2621,Archivists and Curator
+2622,Librarians and Related Information Professional
+263,Social and Religious Professional
+2631,Economist
+2632,Sociologist
+2632,Anthropologist
+2632,Related Professional
+2633,Philosopher
+2633,Historian
+2633,Political Scientist
+2634,Psychologist
+2635,Social Work and Counselling Professional
+2636,Religious Professional
+264,Author
+264,Journalist
+264,Linguist
+2641,Authors and Related Writer
+2642,Journalist
+2643,Translator
+2643,Interpreter
+2643,Other Linguist
+265,Creative and Performing Artist
+2651,Visual Artist
+2652,Musician
+2652,Singer
+2652,Composer
+2653,Dancers and Choreographer
+2654,Film Producer
+2654,Stage Producer
+2654,Related Director
+2654,Producer
+2655,Actor
+2656,"Announcers on Radio, Television and Other Media"
+2659,Creative and Performing Artists Not Elsewhere Classified
+3,Technicians and Associate Professional
+31,Science and Engineering Associate Professional
+311,Physical and Engineering Science Technician
+3111,Chemical and Physical Science Technician
+3112,Civil Engineering Technician
+3113,Electrical Engineering Technician
+3114,Electronics Engineering Technician
+3115,Mechanical Engineering Technician
+3116,Chemical Engineering Technician
+3117,Mining and metallurgical technician
+3118,Draughtsperson
+3119,Physical and Engineering Science Technicians Not Elsewhere Classified
+312,Mining Supervisor
+312,Manufacturing Supervisor
+312,Construction Supervisor
+3121,Mining Supervisor
+3122,Manufacturing Supervisor
+3123,Construction Supervisor
+313,Process Control Technician
+3131,Power Production Plant Operator
+3132,Incinerator and Water Treatment Plant Operator
+3133,Chemical Processing Plant Controller
+3134,Petroleum and Natural Gas Refining Plant Operator
+3135,Metal Production Process Controller
+3139,Process Control Technicians Not Elsewhere Classified
+314,Life Science Technicians and Related Associate Professional
+3141,Life Science Technicians (excluding Medical)
+3142,Agricultural Technician
+3143,Forestry Technician
+315,Ship and Aircraft Controllers and Technician
+3151,Ships' Engineer
+3152,Ships' Deck Officers and Pilot
+3153,Aircraft Pilots and Related Associate Professional
+3154,Air Traffic Controller
+3155,Air Traffic Safety Electronics Technician
+32,Health Associate Professional
+321,Medical and Pharmaceutical Technician
+3211,Medical Imaging and Therapeutic Equipment Technician
+3212,Medical and Pathology Laboratory Technician
+3213,Pharmaceutical Technicians and Assistant
+3214,Medical and Dental Prosthetic Technician
+322,Nursing and Midwifery Associate Professional
+3221,Nursing Associate Professional
+3222,Midwifery Associate Professional
+323,Traditional and Complementary Medicine Associate Professional
+3230,Traditional and Complementary Medicine Associate Professional
+324,Veterinary Technicians and Assistant
+3240,Veterinary Technicians and Assistant
+325,Other Health Associate Professional
+3251,Dental Assistants and Therapist
+3252,Medical Records and Health Information Technician
+3253,Community Health Worker
+3254,Dispensing Optician
+3255,Physiotherapy Technicians and Assistant
+3256,Medical Assistant
+3257,Environmental and Occupational Health Inspectors and Associate
+3258,Ambulance Worker
+3259,Health Associate Professionals Not Elsewhere Classified
+33,Business and Administration Associate Professional
+331,Financial and Mathematical Associate Professional
+3311,Securities and Finance Dealers and Broker
+3312,Credit and Loans Officer
+3313,Accounting Associate Professional
+3314,Statistical Professional
+3314,Mathematical Professional
+3314,Related Associate Professional
+3315,Valuers and Loss Assessor
+332,Sales and Purchasing Agents and Broker
+3321,Insurance Representative
+3322,Commercial Sales Representative
+3323,Buyer
+3324,Trade Broker
+333,Business Services Agent
+3331,Clearing and Forwarding Aent
+3332,Conference and Event Planner
+3333,Employment agents and contractor
+3334,Real Estate Agents and Property Manager
+3339,Business Services Agents Not Elsewhere Classified
+334,Administrative and Specialized Secretary
+3341,Office Supervisor
+3342,Legal Secretary
+3343,Administrative and Executive Secretary
+3344,Medical Secretary
+335,Government Regulatory Associate Professional
+3351,Customs and Border Inspector
+3352,Government Tax and Excise Official
+3353,Government Social Benefits Official
+3354,Government Licensing Official
+3355,Police Inspectors and Detective
+3359,Government Regulatory AssociatePprofessionals Not Elsewhere Classified
+34,Legal Professional
+34,Social Professional
+34,Cultural Professional
+34,Related Associate Professional
+341,Legal Professional
+341,Social Professional
+341,Religious Associate Professional
+3411,Legal and Related Associate Professional
+3412,Social Work Associate Professional
+3413,Religious Associate Professional
+342,Sports and Fitness Worker
+3421,Athletes and Sports Player
+3422,Sports Coach
+3422,Instructor
+3422,Official
+3423,Fitness and Recreation Instructors and Programme Leader
+343,Artistic Professional
+343,Cultural Professional
+343,Culinary Associate Professional
+3431,Photographer
+3432,Interior Designers and Decorator
+3433,Gallery Technician
+3433,Museum Technician
+3433,Library Technician
+3434,Chef
+3435,Other Artistic and Cultural Associate Professional
+35,Information and Communications Technician
+351,Information and Communications Technology Operations and User Support Technician
+3511,Information and Communications Technology Operations Technician
+3512,Information and Communications Technology User Support Technician
+3513,Computer Network and Systems Technician
+3514,Web Technician
+352,Telecommunications and Broadcasting Technician
+3521,Broadcasting and Audio-visual Technician
+3522,Telecommunications Engineering Technician
+4,Clerical Support Worker
+41,General and Keyboard Clerk
+411,General Office Clerk
+4110,General Office Clerk
+412,Secretaries (general)
+4120,Secretaries (general)
+413,Keyboard Operator
+4131,Typists and Word Processing Operator
+4132,Data Entry Clerk
+42,Customer Services Clerk
+421,Teller
+421,Money Collector
+421,Related Clerk
+4211,Bank Tellers and Related Clerk
+4212,Bookmakers Worker
+4212,Croupiers Worker
+4212,Related Gaming Worker
+4213,Pawnbrokers and Money-lender
+4214,Debt Collectors and Related Worker
+422,Client Information Worker
+4221,Travel Consultants and Clerk
+4222,Contact Centre Information Clerk
+4223,Telephone Switchboard Operator
+4224,Hotel Receptionist
+4225,Inquiry Clerk
+4226,Receptionists (general)
+4227,Survey and Market Research Interviewer
+4229,Client Information Workers Not Elsewhere Classified
+43,Numerical and Material Recording Clerk
+431,Numerical Clerk
+4311,Accounting and Bookkeeping Clerk
+4312,Statistical Clerk
+4312,Finance Clerk
+4312,Insurance Clerk
+4313,Payroll Clerk
+432,Material Recording and Transport Clerk
+4321,Stock Clerk
+4322,Production Clerk
+4323,Transport Clerk
+44,Other Clerical Support Worker
+441,Other Clerical Support Worker
+4411,Library Clerk
+4412,Mail Carriers and Sorting Clerk
+4413,Coding Clerk
+4413,Proofreading Clerk
+4413,Related Clerk
+4414,Scribes and Related Worker
+4415,Filing and Copying Clerk
+4416,Personnel Clerk
+4419,Clerical Support Workers Not Elsewhere Classified
+5,Service and Sales Worker
+51,Personal Service Worker
+511,Travel Attendant
+511,Conductor
+511,Guide
+5111,Travel Attendants and Travel Steward
+5112,Transport Conductor
+5113,Travel Guide
+512,Cook
+5120,Cook
+513,Waiters and Bartender
+5131,Waiter
+5132,Bartender
+514,Hairdressers Worker
+514,Beauticians Worker
+514,Related Worker
+5141,Hairdresser
+5142,Beauticians and Related Worker
+515,Building and Housekeeping Supervisor
+5151,"Cleaning and Housekeeping Supervisors in Offices, Hotels and Other Establishment"
+5152,Domestic Housekeeper
+5153,Building Caretaker
+516,Other Personal Services Worker
+5161,Astrologers Worker
+5161,Fortune-tellers Worker
+5161,Related Worker
+5162,Companions and Valet
+5163,Undertakers and Embalmer
+5164,Pet Groomers and Animal Care Worker
+5165,Driving Instructor
+5169,Personal Services Workers Not Elsewhere Classified
+52,Sales Worker
+521,Street and Market Salesperson
+5211,Stall and Market Salesperson
+5212,Street Food Salesperson
+522,Shop Aalesperson
+5221,Shopkeeper
+5222,Shop Supervisor
+5223,Shop Sales Assistant
+523,Cashiers and Ticket Clerk
+5230,Cashiers and Ticket Clerk
+524,Other Sales Worker
+5241,Fashion and Other Model
+5242,Sales Demonstrator
+5243,Door-to-door Salesperson
+5244,Contact Centre Salesperson
+5245,Service Station Attendant
+5246,Food Service Counter Attendant
+5249,Sales Workers Not Elsewhere Classified
+53,Personal Care Worker
+531,Child Care Workers and Teachers' Aide
+5311,Child Care Worker
+5312,Teachers' Aide
+532,Personal Care Workers in Health Service
+5321,Health Care Assistant
+5322,Home-based Personal Care Worker
+5329,Personal Care Workers in Health Services Not Elsewhere Classified
+54,Protective Services Worker
+541,Protective Services Worker
+5411,Fire Fighter
+5412,Police Officer
+5413,Prison Guard
+5414,Security Guard
+5419,Protective Services Workers Not Elsewhere Classified
+6,Skilled Agricultural Worker
+6,Forestry Worker
+6,Fishery Worker
+61,Market-oriented Skilled Agricultural Worker
+611,Market Gardeners and Crop Grower
+6111,Field Crop and Vegetable Grower
+6112,Tree and Shrub Crop Grower
+6113,Gardener
+6113,Horticultural
+6113,Nursery Grower
+6114,Mixed Crop Grower
+612,Animal Producer
+6121,Livestock and Dairy Producer
+6122,Poultry Producer
+6123,Apiarists and Sericulturist
+6129,Animal Producers Not Elsewhere Classified
+613,Mixed Crop and Animal Producer
+6130,Mixed Crop and Animal Producer
+62,Market-Oriented Skilled Forestry Worker
+62,Fishery Worker
+62,Hunting Worker
+621,Forestry and Related Worker
+6210,Forestry and Related Worker
+622,Fishery Worker
+622,Hunter
+622,Trapper
+6221,Aquaculture Worker
+6222,Inland and Coastal Waters Fishery Worker
+6223,Deep-sea Fishery Worker
+6224,Hunters and Trapper
+63,Subsistence Farmer
+63,Fisher
+63,Hunter
+63,Gatherer
+631,Subsistence Crop Farmer
+6310,Subsistence Crop Farmer
+632,Subsistence Livestock Farmer
+6320,Subsistence Livestock Farmer
+633,Subsistence Mixed Crop and Livestock Farmer
+6330,Subsistence Mixed Crop and Livestock Farmer
+634,Subsistence Fisher
+634,Hunter
+634,Trapper
+634,Gatherer
+6340,Subsistence Fisher
+6340,Hunter
+6340,Trapper
+6340,Gatherer
+7,Craft and Related Trades Worker
+71,Building and Related Trades Workers (excluding Electricians)
+711,Building Frame and Related Trades Worker
+7111,House Builder
+7112,Bricklayers and Related Worker
+7113,Stonemason
+7113,Stone Cutter
+7113,Splitter
+7113,Carver
+7114,Concrete Placers Worker
+7114,Concrete Finishers Worker
+7114,Related Worker
+7115,Carpenters and Joiner
+7119,Building Frame and Related Trades Workers Not Elsewhere Classified
+712,Building Finishers and Related Trades Worker
+7121,Roofer
+7122,Floor Layers and Tile Setter
+7123,Plasterer
+7124,Insulation Worker
+7125,Glazier
+7126,Plumbers and Pipe Fitter
+7127,Air Conditioning and Refrigeration Mechanic
+713,Painter
+713,Building Structure Cleaner
+713,Related Trades Worker
+7131,Painters and Related Worker
+7132,Spray Painters and Varnisher
+7133,Building Structure Cleaner
+72,Metal Worker
+72,Machinery Worker
+72,Related Trades Worker
+721,Sheet and Structural Metal Worker
+721,Moulders and Welder
+721,and Related Worker
+7211,Metal Moulders and Coremaker
+7212,Welders and Flame Cutter
+7213,Sheet Metal Worker
+7214,Structural Metal Preparers and Erector
+7215,Riggers and Cable Splicer
+722,Blacksmiths Worker
+722,Toolmakers Worker
+722,Related Trades Worker
+7221,Blacksmiths Worker
+7221,Hammersmiths Worker
+7221,Forging Press Worker
+7222,Toolmakers and Related Worker
+7223,Metal Working Machine Tool Setters and Operator
+7224,Metal Polisher
+7224,Wheel Grinder
+7224,Tool Sharpener
+723,Machinery Mechanics and Repairer
+7231,Motor Vehicle Mechanics and Repairer
+7232,Aircraft Engine Mechanics and Repairer
+7233,Agricultural and Industrial Machinery Mechanics and Repairer
+7234,Bicycle and Related Repairer
+73,Handicraft and Printing Worker
+731,Handicraft Worker
+7311,Precision-instrument Makers and Repairer
+7312,Musical Instrument Makers and Tuner
+7313,Jewellery and Precious Metal Worker
+7314,Potters and Related Worker
+7315,Glass Maker
+7315,Cutter
+7315,Grinder
+7315,Finisher
+7316,Sign Writer
+7316,Decorative Painter
+7316,Engraver
+7316,Etcher
+7317,"Handicraft Workers in Wood, Basketry and Related Material"
+7318,"Handicraft Workers in Textile, Leather and Related Material"
+7319,Handicraft Workers Not Elsewhere Classified
+732,Printing Trades Worker
+7321,Pre-press Technician
+7322,Printer
+7323,Print Finishing and Binding Worker
+74,Electrical and Electronics Trades Worker
+741,Electrical Equipment Installers and Repairer
+7411,Building and Related Electrician
+7412,Electrical Mechanics and Fitter
+7413,Electrical Line Installers and Repairer
+742,Electronics and Telecommunications Installers and Repairer
+7421,Electronics Mechanics and Servicer
+7422,Information and Communications Technology Installers and Servicer
+75,Food Processing Worker
+75,Woodworking Worker
+75,Garment Worker
+75,Other Craft Worker
+75,Related Trades Worker
+751,Food Processing and Related Trades Worker
+7511,Butcher
+7511,Fishmonger
+7511,Related Food Preparer
+7512,Baker
+7512,Pastry-cook
+7512,Confectionery Maker
+7513,Dairy Products Maker
+7514,Fruit
+7514,Vegetable
+7514,Related Preserver
+7515,Food and Beverage Tasters and Grader
+7516,Tobacco Preparers and Tobacco Products Maker
+752,Wood Treaters Worker
+752,Cabinet-makers Worker
+752,Related Trades Worker
+7521,Wood Treater
+7522,Cabinet-makers and Related Worker
+7523,Woodworking Machine Tool Setters and Operator
+753,Garment and Related Trades Worker
+7531,Tailor
+7531,Dressmaker
+7531,Furrier
+7531,Hatter
+7532,Garment and Related Patternmakers and Cutter
+7533,Sewing Worker
+7533,Embroidery Worker
+7533,Related Worker
+7534,Upholsterers and Related Worker
+7535,Pelt Dresser
+7535,Tanner
+7535,Fellmonger
+7536,Shoemakers and Related Worker
+754,Other Craft and Related Worker
+7541,Underwater Diver
+7542,Shotfirers and Blaster
+7543,Product Graders and Testers (except Foods and Beverages)
+7544,Fumigators and Other Pest and Weed Controller
+7549,Craft and Related Workers not Elsewhere Classified
+8,Plant and Machine Operator
+8,and Assembler
+81,Stationary Plant and Machine Operator
+811,Mining and Mineral Processing Plant Operator
+8111,Miners and Quarrier
+8112,Mineral and Stone Processing Plant Operator
+8113,Well Drillers and Borers and Related Worker
+8114,Cement Operator
+8114,Stone Operator
+8114,Other Mineral Products Machine Operator
+812,Metal Processing and Finishing Plant Operator
+8121,Metal Processing Plant Operator
+8122,Metal Finishing Operator
+8122,Plating Operator
+8122,Coating Machine Operator
+813,Chemical and Photographic Products Plant and Machine Operator
+8131,Chemical Products Plant and Machine Operator
+8132,Photographic Products Machine Operator
+814,Rubber Operator
+814,Plastic Operator
+814,Paper Products Machine Operator
+8141,Rubber Products Machine Operator
+8142,Plastic Products Machine Operator
+8143,Paper Products Machine Operator
+815,Textile Operator
+815,Fur Operator
+815,Leather Products Machine Operator
+8151,Fibre Preparing Operator
+8151,Spinning Operator
+8151,Winding Machine Operator
+8152,Weaving and Knitting Machine Operator
+8153,Sewing Machine Operator
+8154,Bleaching Operator
+8154,Dyeing Operator
+8154,Fabric Cleaning Machine Operator
+8155,Fur and Leather Preparing Machine Operator
+8156,Shoemaking and Related Machine Operator
+8157,Laundry Machine Operator
+8159,Textile
+8159,Fur
+8159,Leather Products Machine Operators Not Elsewhere Classified
+816,Food and Related Products Machine Operator
+8160,Food and Related Products Machine Operator
+817,Wood Processing and Papermaking Plant Operator
+8171,Pulp and Papermaking Plant Operator
+8172,Wood Processing Plant Operator
+818,Other Stationary Plant and Machine Operator
+8181,Glass and Ceramics Plant Operator
+8182,Steam Engine and Boiler Operator
+8183,Packing Operator
+8183,Bottling Operator
+8183,Labelling Machine Operator
+8189,Stationary Plant and Machine Operators Not Elsewhere Classified
+82,Assembler
+821,Assembler
+8211,Mechanical Machinery Assembler
+8212,Electrical and Electronic Equipment Assembler
+8219,Assemblers Not Elsewhere Classified
+83,Drivers and Mobile Plant Operator
+831,Locomotive Engine Drivers and Related Worker
+8311,Locomotive Engine Driver
+8312,Railway Brake Operator
+8312,Signal Operator
+8312,Switch Operator
+832,Car Driver
+832,Van Driver
+832,Motorcycle Driver
+8321,Motorcycle Driver
+8322,Car Driver
+8322,Taxi Driver
+8322,Van Driver
+833,Heavy Truck and Bus Driver
+8331,Bus and Tram Driver
+8332,Heavy Truck and Lorry Driver
+834,Mobile Plant Operator
+8341,Mobile Farm and Forestry Plant Operator
+8342,Earthmoving and Related Plant Operator
+8343,Crane operator
+8343,hoist operator
+8343,related plant operator
+8344,Lifting Truck Operator
+835,Ships' Deck Crews and Related Worker
+8350,Ships' Deck Crews and Related Worker
+9,Elementary Occupation
+91,Cleaners and Helper
+911,Domestic Helper
+911,Hotel Helper
+911,Office Cleaner
+911,Helper
+9111,Domestic Cleaners and Helper
+9112,"Cleaners and Helpers in Offices, Hotels and Other Establishment"
+912,Vehicle Worker
+912,Window Worker
+912,Laundry Worker
+912,Other Hand Cleaning Worker
+9121,Hand Launderers and Presser
+9122,Vehicle Cleaner
+9123,Window Cleaner
+9129,Other Cleaning Worker
+92,Agricultural Labourer
+92,Forestry Labourer
+92,Fishery Labourer
+921,Agricultural Labourer
+921,Forestry Labourer
+921,Fishery Labourer
+9211,Crop Farm Labourer
+9212,Livestock Farm Labourer
+9213,Mixed Crop and Livestock Farm Labourer
+9214,Garden and Horticultural Labourer
+9215,Forestry Labourer
+9216,Fishery and Aquaculture Labourer
+93,"Labourers in Mining, Construction, Manufacturing and Transport"
+931,Mining and Construction Labourer
+9311,Mining and Quarrying Labourer
+9312,Civil Engineering Labourer
+9313,Building Construction Labourer
+932,Manufacturing Labourer
+9321,Hand Packer
+9329,Manufacturing Labourers Not Elsewhere Classified
+933,Transport and Storage Labourer
+9331,Hand and Pedal Vehicle Driver
+9332,Drivers of Animal-drawn Vehicles and Machinery
+9333,Freight Handler
+9334,Shelf Filler
+94,Food Preparation Assistant
+941,Food Preparation Assistant
+9411,Fast Food Preparer
+9412,Kitchen Helper
+95,Street and Related Sales and Service Worker
+951,Street and Related Service Worker
+9510,Street and Related Service Worker
+952,Street Vendors (excluding Food)
+9520,Street Vendors (excluding Food)
+96,Refuse Workers and Other Elementary Worker
+961,Refuse Worker
+9611,Garbage and Recycling Collector
+9612,Refuse Sorter
+9613,Sweepers and Related Labourer
+962,Other Elementary Worker
+9621,Messengers Porter
+9621,Package Deliverers Porter
+9621,Luggage Porter
+9622,Odd Job Person
+9623,Meter Readers and Vending-machine Collector
+9624,Water and Firewood Collector
+9629,Elementary Workers Not Elsewhere Classified
+0,Armed Forces Occupation
+1,Commissioned Armed forces Officer
+11,Commissioned Armed Forces Officer
+110,Commissioned Armed Forces Officer
+2,Non-commissioned Armed Forces Officer
+21,Non-commissioned Armed Forces Officer
+210,Non-commissioned Armed Forces Officer
+3,Armed Forces Occupation
+3,Other Rank
+31,Armed Forces Occupation
+31,Other Rank
+310,Armed Forces Occupation
+310,Other Rank
