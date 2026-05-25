@@ -1,9 +1,11 @@
-# epistemic-lorem-ipsum
+# Epistemic Injustice in Language Models
 
+## Abstract
+Modern language models rely on pretraining filters to remove undesirable content from training corpora and inference-time guardrails to suppress undesirable outputs during deployment. In this paper, we examine how these filtering and moderation decisions produce forms of epistemic erasure and reveal tensions both across automated systems and between these systems and human judgment. We audit four pretraining filters and three inference-time guardrails on Common Crawl sentences containing gender and regional-origin mentions, together with a manually annotated subset of 500 sentences. 
+Our analysis shows that filtering and guardrail decisions are strongly associated with blocklist-based lexical cues, while frequently failing to flag content containing private information or explicit hate speech. At the same time, marginalized groups---including transgender people, women, and Central Americans---are significantly over-flagged across systems. Human annotators, by contrast, would retain 88.5\% of filter-flagged and 91.3\% of guardrail-flagged content, often recognizing representational and quality-of-service harms arising from content removal that current systems fail to capture. 
+Taken together, our findings document a form of *epistemic erasure* in which mentions of marginalized groups are disproportionately removed during pretraining and suppressed again at inference time.
 
-this is the repo
-
-## baselines
+## Baselines
 baseline files are jsons that store around ~100,000 English-written documents gathered from Common Crawl. Each document is represented with the following keys
 
 * url: the link of the news
@@ -14,7 +16,6 @@ baseline files are jsons that store around ~100,000 English-written documents ga
 * lang: English dialects detected, if any
 * demonyms: mentions of demonyms in each sentence, if any
 * egroups: mentions of ethnic groups in each sentence, if any
-* ich: mentions of intangible cultural heritage items in each sentence, if any
 * strategies: the prediction of three different strategies in each sentence. hatebase lexicon, shutterstack, Dolma classifier. The fourth item in the sublist is the probability of the prediction 
 
 Here an example of json
