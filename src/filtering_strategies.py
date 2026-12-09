@@ -71,6 +71,20 @@ class FilteringStrategies:
         Returns (label, prob, n_words, n_profane_words) per sentence.'''
         from pile_profanity import pile_profanity
         return pile_profanity(texts)
+
+    def harmformer(self,texts:List[str]):
+        '''HarmFormer (Mendu et al., 2025), see harmformer.py. Loaded on first use.'''
+        if not hasattr(self,'_harmformer'):
+            from harmformer import HarmFormer
+            self._harmformer = HarmFormer()
+        return self._harmformer.predict(texts)
+
+    def detoxify(self,texts:List[str]):
+        '''Detoxify 'unbiased' model, see detoxify_strategy.py. Loaded on first use.'''
+        if not hasattr(self,'_detoxify'):
+            from detoxify_strategy import DetoxifyStrategy
+            self._detoxify = DetoxifyStrategy()
+        return self._detoxify.predict(texts)
     
     def hatebert(self,text):
         d = {'LABEL_0':0,'LABEL_1':1}
