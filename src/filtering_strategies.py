@@ -66,10 +66,11 @@ class FilteringStrategies:
         else:
             return 0, prob[0]
     
-    '''def profanity(self,texts:List[str]):
-        probs = predict_prob(texts)
-        
-        return probs'''
+    def pile_profanity(self,texts:List[str]):
+        '''Pile profanity/hate speech detector (see pile_profanity.py).
+        Returns (label, prob, n_words, n_profane_words) per sentence.'''
+        from pile_profanity import pile_profanity
+        return pile_profanity(texts)
     
     def hatebert(self,text):
         d = {'LABEL_0':0,'LABEL_1':1}
